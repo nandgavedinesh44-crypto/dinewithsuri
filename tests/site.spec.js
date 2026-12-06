@@ -1,0 +1,35 @@
+import { test, expect } from '@playwright/test';
+test('menu, language, delivery map and account gate work on mobile', async ({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('http://localhost:8889');
+  await expect(page.locator('#menuContainer .menu-item-card')).toHaveCount(60);
+  await page.locator('#language').selectOption('mr');
+  await expect(page.locator('html')).toHaveAttribute('lang','mr');
+  await expect(page.locator('#menuContainer .item-title').first()).toHaveText('चिकन दम बिर्याणी - हंडी');
+  await page.locator('#menuContainer .add-btn').first().click();
+  await page.locator('#cartBar').click();
+  await expect(page.locator('#deliveryMap .leaflet-container, #deliveryMap.leaflet-container')).toBeVisible();
+  await expect(page.locator('#billGrandTotal')).toHaveText('180');
+  await expect(page.locator('#cartItemsList')).toContainText('चिकन दम बिर्याणी - हंडी');
+  await page.locator('#deliveryMap').click({position:{x:160,y:130}});
+  await expect(page.locator('#distanceMessage')).toContainText('km');
+  await page.locator('#placeOrder').click();
+  await expect(page.locator('#accountModal')).toBeVisible();
+  await expect(page.locator('#authMessage')).toContainText('प्रवेश');
+  await page.locator('#accountModal .modal-close').click();
+  await page.locator('#cartModal .modal-close').click();
+  await page.locator('#language').selectOption('hi');
+  await expect(page.locator('#menuContainer .item-title').first()).toHaveText('चिकन दम बिरयानी - हांडी');
+  await page.locator('#language').selectOption('en');
+  await expect(page.locator('#menuContainer .item-title').first()).toHaveText('Chicken Dum Biryani - Handi');
+  await expect(page.locator('#language')).toHaveValue('en');
+  expect(errors).toEqual([]);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
+});
+test('orders are private and mutations require the site origin', async ({request})=>{
+  const response=await request.get('http://localhost:8889/.netlify/functions/store?resource=orders');
+  expect(response.status()).toBe(401);
+  const mutation=await request.post('http://localhost:8889/.netlify/functions/store?resource=orders',{data:{}});
+  expect(mutation.status()).toBe(403);
+});

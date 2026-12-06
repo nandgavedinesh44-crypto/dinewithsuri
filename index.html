@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Dine with Suri | Authentic Dum Biryani & 5-Star Culinary Flavors | Latur</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --gold: #e5a93b;
+      --gold-light: #f7d37e;
+      --gold-dark: #b88226;
+      --crimson: #d32027;
+      --crimson-glow: rgba(211, 32, 39, 0.4);
+      --bg-deep: #0b0c10;
+      --bg-surface: #13141a;
+      --bg-card: #181922;
+      --border-subtle: #272836;
+      --text-main: #f5f6fa;
+      --text-muted: #9ba1b5;
+      --veg: #22a048;
+      --non-veg: #e23744;
+      --egg: #e59819;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      padding-bottom: 95px;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    /* Top Banner Bar */
+    .top-promo {
+      background: linear-gradient(90deg, #8b1419, #e22d38, #8b1419);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      text-align: center;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    /* Sticky Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(19, 20, 26, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .brand-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    /* SVG Brand Logo */
+    .brand-logo-svg {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 10px rgba(226, 45, 56, 0.45));
+    }
+
+    .brand-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-style: italic;
+      color: #fff;
+      letter-spacing: -0.2px;
+      line-height: 1.05;
+      text-shadow: 0 0 12px rgba(229, 169, 59, 0.3);
+    }
+    .brand-title span {
+      color: var(--gold-light);
+    }
+
+    .brand-sub {
+      font-size: 0.65rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-top {
+      background: rgba(229, 169, 59, 0.12);
+      border: 1px solid rgba(229, 169, 59, 0.35);
+      color: var(--gold-light);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .btn-top:hover {
+      background: var(--gold);
+      color: #111;
+    }
+
+    /* Location Bar */
+    .location-strip {
+      background: #101116;
+      border-bottom: 1px solid #1c1d27;
+      padding: 6px 16px;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+    }
+    .location-strip strong {
+      color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 40px 18px 30px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 20%, rgba(211, 32, 39, 0.18) 0%, rgba(11, 12, 16, 0.95) 80%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(229, 169, 59, 0.12);
+      border: 1px solid rgba(229, 169, 59, 0.4);
+      color: var(--gold);
+      padding: 5px 14px;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+    .hero h1 span {
+      background: linear-gradient(135deg, #fff 10%, var(--gold-light) 60%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      max-width: 640px;
+      margin: 0 auto 20px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold) 0%, #ca8a1b 100%);
+      color: #0b0c10;
+      font-weight: 800;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 18px rgba(229, 169, 59, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 22px rgba(229, 169, 59, 0.5);
+    }
+    .btn-outline-red {
+      background: rgba(226, 45, 56, 0.1);
+      border: 1px solid var(--crimson);
+      color: #fff;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    /* 5-Star Story Section */
+    .story-section {
+      padding: 40px 16px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .section-eyebrow {
+      color: var(--gold);
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-align: center;
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      text-align: center;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .section-title span {
+      color: var(--gold-light);
+    }
+    .section-sub {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .pedigree-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+    .pedigree-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .pedigree-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+    }
+    .brand-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .brand-chip {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* 5 Dum Pillars */
+    .craft-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .craft-card {
+      background: linear-gradient(180deg, #181923 0%, #12131a 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 18px 14px;
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .craft-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(229, 169, 59, 0.5);
+    }
+    .craft-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(229, 169, 59, 0.12);
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      margin: 0 auto 10px;
+    }
+    .craft-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+    .craft-desc {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Food Gallery Showcase */
+    .gallery-strip {
+      padding: 24px 16px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .gallery-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .dish-photo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .dish-img-box {
+      width: 100%;
+      height: 180px;
+      background: #111;
+      position: relative;
+      overflow: hidden;
+    }
+    .dish-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .dish-photo-card:hover .dish-img-box img {
+      transform: scale(1.05);
+    }
+    .dish-tag {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(229, 169, 59, 0.4);
+      color: var(--gold-light);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .dish-info-card {
+      padding: 12px;
+    }
+    .dish-info-card h4 {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .dish-info-card p {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* Menu & Sticky Controls */
+    .menu-section {
+      padding: 20px 12px 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .sticky-controls {
+      position: sticky;
+      top: 68px;
+      z-index: 95;
+      background: rgba(11, 12, 16, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 10px 0;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 8px 14px;
+      margin-bottom: 10px;
+      transition: border-color 0.2s;
+    }
+    .search-box:focus-within {
+      border-color: var(--gold);
+    }
+    .search-box input {
+      border: none;
+      background: transparent;
+      outline: none;
+      width: 100%;
+      margin-left: 10px;
+      font-size: 0.88rem;
+      color: #fff;
+    }
+    .search-box input::placeholder {
+      color: #6d7388;
+    }
+
+    .diet-filters {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+    }
+    .diet-filters::-webkit-scrollbar { display: none; }
+    .diet-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .diet-btn.active {
+      background: #252835;
+      color: #fff;
+      border-color: #555b74;
+    }
+
+    .category-scroll {
+      display: flex;
+      overflow-x: auto;
+      gap: 8px;
+      white-space: nowrap;
+      scrollbar-width: none;
+    }
+    .category-scroll::-webkit-scrollbar { display: none; }
+    .cat-btn {
+      padding: 7px 15px;
+      border-radius: 20px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .cat-btn.active {
+      background: linear-gradient(135deg, var(--gold) 0%, #bd8423 100%);
+      border-color: var(--gold);
+      color: #0b0c10;
+      box-shadow: 0 2px 10px rgba(229, 169, 59, 0.3);
+    }
+
+    /* Menu Cards */
+    .menu-item-card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      border: 1px solid var(--border-subtle);
+      transition: border-color 0.2s;
+    }
+    .menu-item-card:hover {
+      border-color: rgba(229, 169, 59, 0.35);
+    }
+    .item-info {
+      flex: 1;
+    }
+    .badge-icon {
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8px;
+      margin-bottom: 5px;
+    }
+    .badge-veg { border: 1.5px solid var(--veg); color: var(--veg); }
+    .badge-veg::after { content: "●"; font-size: 9px; }
+    .badge-nonveg { border: 1.5px solid var(--non-veg); color: var(--non-veg); }
+    .badge-nonveg::after { content: "▲"; font-size: 7px; }
+    .badge-egg { border: 1.5px solid var(--egg); color: var(--egg); }
+    .badge-egg::after { content: "●"; font-size: 9px; }
+
+    .item-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.25;
+    }
+    .item-price {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 4px 0 6px;
+      color: var(--gold-light);
+    }
+    .item-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+    .item-meta {
+      font-size: 0.7rem;
+      color: #7b8196;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .item-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-width: 90px;
+    }
+    .add-btn {
+      width: 90px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      background: rgba(229, 169, 59, 0.1);
+      color: var(--gold-light);
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+    .add-btn:hover {
+      background: var(--gold);
+      color: #000;
+    }
+    .qty-stepper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 90px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--gold) 0%, #bf8521 100%);
+      border-radius: 8px;
+      color: #0b0c10;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 0 8px;
+    }
+    .qty-stepper button {
+      background: transparent;
+      border: none;
+      color: #0b0c10;
+      font-size: 1.15rem;
+      cursor: pointer;
+      font-weight: 900;
+      width: 24px;
+    }
+
+    /* Floating Cart Bar */
+    .cart-float-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      max-width: 680px;
+      margin: 0 auto;
+      background: linear-gradient(90deg, #d32027 0%, #a81319 100%);
+      color: white;
+      border-radius: 12px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 8px 24px rgba(211, 32, 39, 0.55);
+      z-index: 99;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      animation: pulseGlow 2s infinite;
+    }
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 6px 18px rgba(211, 32, 39, 0.4); }
+      50% { box-shadow: 0 10px 28px rgba(211, 32, 39, 0.7); }
+      100% { box-shadow: 0 6px 18px rgba(211, 32, 39, 0.4); }
+    }
+
+    /* Modals */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(6px);
+      z-index: 200;
+      display: none;
+      justify-content: center;
+      align-items: flex-end;
+    }
+    .modal-content {
+      background: var(--bg-surface);
+      color: var(--text-main);
+      width: 100%;
+      max-width: 580px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      border: 1px solid var(--border-subtle);
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px 18px 30px;
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+    .delivery-tip {
+      background: rgba(34, 160, 72, 0.15);
+      border: 1px solid rgba(34, 160, 72, 0.4);
+      color: #4ade80;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cart-item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border-subtle);
+    }
+    .form-group {
+      margin-bottom: 12px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #c0c5d6;
+    }
+    .form-control {
+      width: 100%;
+      padding: 10px 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #fff;
+      outline: none;
+    }
+    .form-control:focus {
+      border-color: var(--gold);
+    }
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      padding: 5px 0;
+      color: var(--text-muted);
+    }
+    .bill-row.total {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #fff;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 10px;
+      margin-top: 5px;
+    }
+    .order-action-btn {
+      width: 100%;
+      background: #25D366;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .upi-gateway-box {
+      margin-top: 12px;
+      padding: 14px;
+      background: #141824;
+      border: 1px solid #1f2c4a;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .upi-qr-image {
+      width: 170px;
+      height: 170px;
+      margin: 10px auto;
+      display: block;
+      border: 2px solid var(--gold);
+      border-radius: 8px;
+      background: white;
+      padding: 6px;
+    }
+
+    /* Order helping Styles */
+    .track-status-box {
+      background: rgba(226, 45, 56, 0.08);
+      border: 1px solid rgba(226, 45, 56, 0.3);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .track-steps {
+      position: relative;
+      padding-left: 30px;
+      margin: 20px 0;
+    }
+    .track-step {
+      position: relative;
+      padding-bottom: 24px;
+    }
+    .track-step::before {
+      content: "";
+      position: absolute;
+      left: -22px;
+      top: 3px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #393b4a;
+      border: 2px solid #181922;
+    }
+    .track-step::after {
+      content: "";
+      position: absolute;
+      left: -16px;
+      top: 18px;
+      width: 2px;
+      height: calc(100% - 15px);
+      background: #272836;
+    }
+    .track-step:last-child::after { display: none; }
+    .track-step.done::before { background: var(--veg); }
+    .track-step.active::before { background: var(--crimson); box-shadow: 0 0 0 4px var(--crimson-glow); }
+    .track-step.done::after { background: var(--veg); }
+
+    /* Footer */
+    footer {
+      background: #090a0d;
+      border-top: 1px solid var(--border-subtle);
+      padding: 40px 16px 20px;
+      text-align: center;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin: 16px 0;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.8rem;
+    }
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement Strip -->
+  <div class="top-promo">
+    <i class="fa-solid fa-crown" style="color:var(--gold-light);"></i>
+    <span>Dine with Suri | Authentic Coal Dum Handi Biryani in Latur | Order Fresh!</span>
+  </div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="header-top">
+      <a href="#" class="brand-container">
+        <img class="brand-logo-svg" src="/images/dine-with-suri-logo.png" alt="Dine with Suri" width="64" height="64">
+
+        <div>
+          <div class="brand-title">Dine with <span>Suri</span></div>
+          <div class="brand-sub">5-Star Culinary Heritage</div>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <select id="language" class="btn-top" aria-label="Language"><option value="en">English</option><option value="mr">मराठी</option><option value="hi">हिन्दी</option></select>
+        <button class="btn-top" id="accountButton">My account</button>
+        <button class="btn-top" onclick="openTrackerModal()">
+          <i class="fa-solid fa-truck-fast"></i> Order help
+        </button>
+        <button class="btn-top" onclick="openReservationModal()" style="border-color: rgba(226,45,56,0.4); color: #fff; background: rgba(226,45,56,0.15);">
+          <i class="fa-solid fa-chair"></i> Book Table
+        </button>
+      </div>
+    </div>
+
+    <div class="location-strip">
+      <i class="fa-solid fa-location-dot" style="color:var(--crimson);"></i>
+      <span>Beside COCSIT College, Opposite Abhinav Complex, <strong>Ambajogai Road, Latur</strong></span>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <img class="hero-logo" src="/images/dine-with-suri-logo.png" alt="Dine with Suri restaurant logo" width="572" height="576" fetchpriority="high">
+    <div class="hero-badge">
+      <i class="fa-solid fa-award"></i> 6+ Years Luxury Hospitality Pedigree
+    </div>
+    <h1>Mastering the True Art of <span>Coal Dum Biryani</span></h1>
+    <p class="hero-lead">
+      Crafted with slow-fire coal dum, 100% pure desi ghee, aged long-grain basmati, and overnight spiced marinades. Five-star standard taste, made accessible for everyone in Latur.
+    </p>
+    <div class="hero-cta-group">
+      <a href="#menuSection" class="btn-gold">
+        <i class="fa-solid fa-utensils"></i> Order Online Now
+      </a>
+      <a href="#brandStory" class="btn-outline-red">
+        <i class="fa-solid fa-fire-flame-curved"></i> Our 5-Star Craft
+      </a>
+    </div>
+  </section>
+
+  <!-- Brand Story & 5-Star Pedigree -->
+  <section class="story-section" id="brandStory">
+    <div class="section-eyebrow">Executive Culinary Pedigree</div>
+    <h2 class="section-title">From <span>Luxury Hotels</span> to Latur's Best Handi</h2>
+    <p class="section-sub">
+      Bringing the uncompromising culinary discipline, hygiene standards, and recipe perfection of India's premier luxury hotel kitchens directly to your plate.
+    </p>
+
+    <div class="pedigree-grid">
+      <div class="pedigree-card">
+        <h3 style="color:#fff; font-size:1.1rem; margin-bottom:8px;">
+          <i class="fa-solid fa-hotel" style="color:var(--gold); margin-right:6px;"></i> 6+ Years 5-Star Heritage
+        </h3>
+        <p style="font-size:0.84rem; color:var(--text-muted); line-height:1.5;">
+          Our kitchen leadership brings over six years of seasoned hospitality experience working inside the prestigious kitchens of top luxury brands. Every recipe at Dine with Suri adheres to strict five-star food safety, temperature control, and authentic marinades.
+        </p>
+        <div class="brand-chips">
+          <span class="brand-chip"><i class="fa-solid fa-star" style="color:var(--gold);"></i> Marriott International</span>
+          <span class="brand-chip"><i class="fa-solid fa-star" style="color:var(--gold);"></i> ITC Luxury Hotels</span>
+          <span class="brand-chip"><i class="fa-solid fa-star" style="color:var(--gold);"></i> The Orchid Ecotel</span>
+        </div>
+      </div>
+
+      <div class="pedigree-card">
+        <h3 style="color:#fff; font-size:1.1rem; margin-bottom:8px;">
+          <i class="fa-solid fa-heart-pulse" style="color:var(--crimson); margin-right:6px;"></i> The Dine with Suri Philosophy
+        </h3>
+        <p style="font-size:0.84rem; color:var(--text-muted); line-height:1.5;">
+          We believe genuine taste cannot be rushed. No artificial colors, no stale reheated gravies, and no shortcuts. We procure tender fresh chicken daily and cook every Handi fresh in controlled batches so each basmati grain remains separate, fragrant, and juicy.
+        </p>
+        <div class="brand-chips">
+          <span class="brand-chip"><i class="fa-solid fa-check" style="color:var(--veg);"></i> No Artificial Essences</span>
+          <span class="brand-chip"><i class="fa-solid fa-check" style="color:var(--veg);"></i> Daily Farm Fresh Chicken</span>
+          <span class="brand-chip"><i class="fa-solid fa-check" style="color:var(--veg);"></i> Real Whole Spices</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- The 5 Dum Biryani Craft Pillars -->
+    <div class="section-eyebrow" style="margin-top:20px;">The Five Pillars of Flavor</div>
+    <h3 class="section-title" style="font-size:1.35rem;">How We Dum Your Biryani</h3>
+
+    <div class="craft-grid">
+      <div class="craft-card">
+        <div class="craft-icon"><i class="fa-solid fa-fire"></i></div>
+        <div class="craft-title">Real Coal Dum</div>
+        <div class="craft-desc">Slow-steamed over glowing charcoal embers (अंगार दम) for a deep, smoky royal aroma.</div>
+      </div>
+
+      <div class="craft-card">
+        <div class="craft-icon"><i class="fa-solid = fa-shield-halved"></i></div>
+        <div class="craft-title">Atta Dough Seal</div>
+        <div class="craft-desc">The handi is hermetically sealed with fresh dough to trap every drop of moisture and aroma.</div>
+      </div>
+
+      <div class="craft-card">
+        <div class="craft-icon"><i class="fa-solid fa-jar"></i></div>
+        <div class="craft-title">Pure Desi Ghee</div>
+        <div class="craft-desc">Layered with aromatic cow desi ghee and premium refined oil. Never heavy, always fragrant.</div>
+      </div>
+
+      <div class="craft-card">
+        <div class="craft-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+        <div class="craft-title">Aged Basmati</div>
+        <div class="craft-desc">Extra-long aged royal Basmati rice cooked to perfection so every single grain stands fluffy and separate.</div>
+      </div>
+
+      <div class="craft-card">
+        <div class="craft-icon"><i class="fa-solid fa-drumstick-bite"></i></div>
+        <div class="craft-title">Fresh Tender Meat</div>
+        <div class="craft-desc">Procured fresh every morning and marinated in beaten curd, ginger-garlic paste & roasted spices.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Dish Photo Showcase -->
+  <section class="gallery-strip">
+    <div class="section-eyebrow">Direct From Our Kitchen</div>
+    <h3 class="section-title" style="font-size:1.3rem; margin-bottom:18px;">Freshly Cooked & Served</h3>
+    
+    <div class="gallery-cards">
+      <div class="dish-photo-card">
+        <div class="dish-img-box">
+          <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80" alt="Dine With Suri Handi Dum Biryani" />
+          <span class="dish-tag">Signature Handi</span>
+        </div>
+        <div class="dish-info-card">
+          <h4>Chicken Dum Biryani (Handi)</h4>
+          <p>Served authentic style with spicy Kat Rassa and creamy chilled Raita.</p>
+        </div>
+      </div>
+
+      <div class="dish-photo-card">
+        <div class="dish-img-box">
+          <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80" alt="Birista Fried Onion Dum Biryani" />
+          <span class="dish-tag">Long Grain Basmati</span>
+        </div>
+        <div class="dish-info-card">
+          <h4>Golden Saffron & Birista Garnish</h4>
+          <p>Fluffy aromatic basmati infused with caramelized onions & desi ghee.</p>
+        </div>
+      </div>
+
+      <div class="dish-photo-card">
+        <div class="dish-img-box">
+          <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80" alt="Crispy Chicken 65 Starter" />
+          <span class="dish-tag">Chef's Special Starter</span>
+        </div>
+        <div class="dish-info-card">
+          <h4>Crispy Chicken 65 Platter</h4>
+          <p>Curry leaf tempered, deep-fried chicken bites served with hot garlic dip.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <main class="menu-section" id="menuSection">
+    <div class="section-eyebrow">Explore Our Menu</div>
+    <h2 class="section-title" style="font-size:1.5rem; margin-bottom:14px;">Freshly Cooked To Order</h2>
+
+    <div class="sticky-controls">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass" style="color:var(--gold);"></i>
+        <input type="text" id="searchInput" placeholder="Search biryani, tandoori, combos, thalis..." oninput="handleSearch()">
+      </div>
+
+      <div class="diet-filters">
+        <button class="diet-btn active" onclick="filterDiet('all', this)">All Dishes</button>
+        <button class="diet-btn" onclick="filterDiet('nonveg', this)">
+          <span class="badge-icon badge-nonveg"></span> Non-Veg
+        </button>
+        <button class="diet-btn" onclick="filterDiet('veg', this)">
+          <span class="badge-icon badge-veg"></span> Pure Veg
+        </button>
+        <button class="diet-btn" onclick="filterDiet('egg', this)">
+          <span class="badge-icon badge-egg"></span> Egg Dishes
+        </button>
+      </div>
+
+      <div class="category-scroll" id="catBar">
+        <button class="cat-btn active" onclick="filterCategory('all', this)">All</button>
+        <button class="cat-btn" onclick="filterCategory('biryani', this)">Dum Biryani</button>
+        <button class="cat-btn" onclick="filterCategory('combos', this)">Value Combos</button>
+        <button class="cat-btn" onclick="filterCategory('buckets', this)">Mega Buckets</button>
+        <button class="cat-btn" onclick="filterCategory('starters', this)">Starters & Tandoor</button>
+        <button class="cat-btn" onclick="filterCategory('thalis', this)">Thalis</button>
+        <button class="cat-btn" onclick="filterCategory('main', this)">Main Gravies</button>
+        <button class="cat-btn" onclick="filterCategory('sides', this)">Roti & Rice</button>
+      </div>
+    </div>
+
+    <div id="menuContainer"></div>
+  </main>
+
+  <!-- Floating Bottom Cart Bar -->
+  <div class="cart-float-bar" id="cartBar" style="display:none;" onclick="openCartModal()">
+    <div>
+      <div style="font-weight: 800; font-size: 0.96rem;">
+        <span id="cartCount">0</span> Items | ₹<span id="cartSubtotal">0</span>
+      </div>
+      <div style="font-size: 0.72rem; opacity: 0.9;" id="cartDeliveryHint">Free delivery above ₹500 within 7 km</div>
+    </div>
+    <div style="font-weight: 800; display:flex; align-items:center; gap:6px;">
+      View Cart <i class="fa-solid fa-chevron-right" style="font-size:0.8rem;"></i>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Modal -->
+  <div class="modal-overlay" id="cartModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 style="font-size: 1.15rem; font-weight: 800; color:#fff;">
+          <i class="fa-solid fa-bag-shopping" style="color:var(--gold);"></i> Your Cart & Checkout
+        </h3>
+        <button class="modal-close" onclick="closeModal('cartModal')">&times;</button>
+      </div>
+
+      <div class="delivery-tip" id="deliveryTipMessage">
+        <i class="fa-solid fa-motorcycle"></i> 
+        <span id="deliveryHintText">Add ₹500+ food for FREE delivery in Latur!</span>
+      </div>
+
+      <div id="cartItemsList" style="margin-bottom: 16px;"></div>
+
+      <!-- Delivery Info -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 14px; margin-bottom: 16px;">
+        <div style="font-weight: 700; font-size: 0.88rem; margin-bottom: 10px; color:#fff;">
+          <i class="fa-solid fa-truck-fast" style="color:var(--gold);"></i> Delivery Details (Latur City)
+        </div>
+        
+        <div class="form-group">
+          <label>Your Full Name *</label>
+          <input type="text" id="custName" class="form-control" placeholder="Enter customer name">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp Mobile Number *</label>
+          <input type="tel" id="custPhone" class="form-control" placeholder="10-digit phone number" maxlength="10">
+        </div>
+        <div class="form-group">
+          <label>Select Latur Locality / Area *</label>
+          <select id="custArea" class="form-control">
+            <option value="Ambajogai Road / Beside COCSIT">Ambajogai Road / Beside COCSIT College</option>
+            <option value="Opposite Abhinav Complex">Opposite Abhinav Complex Area</option>
+            <option value="MIDC / Shivaji Nagar">MIDC / Shivaji Nagar</option>
+            <option value="Ausa Road">Ausa Road</option>
+            <option value="Barshi Road / Signal Camp">Barshi Road / Signal Camp</option>
+            <option value="Chhatrapati Shivaji Chowk">Chhatrapati Shivaji Maharaj Chowk</option>
+            <option value="Khadgaon Road">Khadgaon Road</option>
+            <option value="Other Area in Latur">Other Locality in Latur</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label>Room / Flat / Landmark Address *</label>
+          <textarea id="custAddress" class="form-control" rows="2" placeholder="e.g. Beside COCSIT hostel, Flat No 204"></textarea>
+        </div>
+      </div>
+
+      <section class="service-card">
+        <h3 data-t="deliveryMap">Latur delivery map</h3>
+        <p data-t="radiusHelp">Delivery within 7 km of COCSIT College. Tap the map to select your delivery address.</p>
+        <div id="deliveryMap" aria-label="Latur delivery location map"></div>
+        <button type="button" class="btn-top" id="locateButton" data-t="useLocation">Use my location</button>
+        <p id="distanceMessage" role="status">Select a delivery pin before ordering.</p>
+        <label><input type="checkbox" id="saveDetails" checked> <span data-t="saveDetails">Save my delivery details for next time</span></label>
+      </section>
+      <!-- Payment Method -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 14px; margin-bottom: 16px;">
+        <div style="font-weight: 700; font-size: 0.88rem; margin-bottom: 10px; color:#fff;">
+          <i class="fa-solid fa-wallet" style="color:var(--gold);"></i> Payment Method
+        </div>
+        
+        <label style="display:flex; align-items:center; gap:8px; font-size:0.85rem; margin-bottom: 8px; cursor:pointer;">
+          <input type="radio" name="payMethod" value="UPI" checked onchange="togglePaymentUI()"> 
+          <span>Instant UPI (QR / GPay / PhonePe / Paytm to <strong>8530008437@ybl</strong>)</span>
+        </label>
+        <label style="display:flex; align-items:center; gap:8px; font-size:0.85rem; cursor:pointer;">
+          <input type="radio" name="payMethod" value="COD" onchange="togglePaymentUI()"> Cash on Delivery (COD)
+        </label>
+
+        <div class="upi-gateway-box" id="upiBox" style="display: block;">
+          <p style="font-size: 0.85rem; color:var(--gold-light); font-weight:700;">Scan QR to Pay: 8530008437@ybl</p>
+          <p style="font-size: 0.75rem; color:var(--text-muted);">Exact bill amount pre-configured</p>
+          <img id="upiQrCode" class="upi-qr-image" src="" alt="UPI QR Code" />
+          <a id="upiPayLink" href="#" style="display:inline-block; background:linear-gradient(135deg, var(--gold) 0%, #a87216 100%); color:#000; font-size:0.82rem; font-weight:800; padding:9px 16px; border-radius:6px; text-decoration:none; margin-top:6px;">
+            <i class="fa-solid fa-mobile-screen-button"></i> Tap to Pay via UPI App
+          </a>
+        </div>
+      </div>
+
+      <!-- Bill Breakdown -->
+      <div style="background: #111217; border: 1px solid var(--border-subtle); border-radius: 10px; padding: 12px;">
+        <div class="bill-row"><span>Items Subtotal</span> <span>₹<span id="billSubtotal">0</span></span></div>
+        <div class="bill-row">
+          <span>Delivery Charge (<span id="deliveryRuleText">Below ₹500</span>)</span>
+          <span>₹<span id="billDelivery">50</span></span>
+        </div>
+        <div class="bill-row total"><span>Total Amount</span> <span>₹<span id="billGrandTotal">0</span></span></div>
+      </div>
+
+      <button class="order-action-btn" id="placeOrder" onclick="submitOrder()">
+        <i class="fa-brands fa-whatsapp" style="font-size:1.25rem;"></i> Confirm Order on WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- Table Reservation Modal -->
+  <div class="modal-overlay" id="reserveModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 style="font-size: 1.15rem; font-weight: 800; color:#fff;">
+          <i class="fa-solid fa-utensils" style="color:var(--gold);"></i> Reserve a Table at Dine with Suri
+        </h3>
+        <button class="modal-close" onclick="closeModal('reserveModal')">&times;</button>
+      </div>
+      <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom:14px;">
+        Enjoy fresh Handi Dum Biryani straight off the wood coal embers at our Ambajogai Road restaurant.
+      </p>
+
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" id="resName" class="form-control" placeholder="Enter guest name">
+      </div>
+      <div class="form-group">
+        <label>WhatsApp Number *</label>
+        <input type="tel" id="resPhone" class="form-control" placeholder="10-digit mobile number" maxlength="10">
+      </div>
+      <div class="form-group">
+        <label>Number of Guests *</label>
+        <select id="resGuests" class="form-control">
+          <option value="2 Guests">2 Guests (Couple / Duo)</option>
+          <option value="4 Guests">3 - 4 Guests (Small Family / Friends)</option>
+          <option value="6 Guests">5 - 6 Guests</option>
+          <option value="8+ Guests (Party Feast)">8+ Guests (Party Feast)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Reservation Date & Time *</label>
+        <input type="datetime-local" id="resDateTime" class="form-control">
+      </div>
+      <div class="form-group">
+        <label>Special Requests (e.g. Extra Rassa, Less Spicy, Cake Celebration)</label>
+        <textarea id="resNotes" class="form-control" rows="2" placeholder="Tell our chefs any preferences..."></textarea>
+      </div>
+
+      <button class="order-action-btn" onclick="submitReservation()">
+        <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i> Confirm Reservation on WhatsApp
+      </button>
+    </div>
+  </div>
+
+<div class="modal-overlay" id="accountModal"><div class="modal-content">
+  <div class="modal-header"><h3 data-t="account">Your account</h3><button class="modal-close" onclick="closeModal('accountModal')" aria-label="Close">&times;</button></div>
+  <p data-t="accountHelp">Sign in with email. Your mobile number and delivery details stay ready for your next order.</p>
+  <form id="authForm"><label class="form-group">Email<input class="form-control" id="authEmail" type="email" autocomplete="email" required></label>
+  <label class="form-group"><span data-t="password">Password</span><input class="form-control" id="authPassword" type="password" autocomplete="current-password" minlength="8" required></label>
+  <button class="btn-top" type="submit" data-t="signIn">Sign in</button> <button class="btn-top" type="button" id="signup" data-t="createAccount">Create account</button>
+  <button class="btn-top" type="button" id="recover" data-t="resetPassword">Reset password</button></form>
+  <button class="btn-top" id="signout" hidden data-t="signOut">Sign out</button><p id="authMessage" role="status"></p>
+</div></div>
+<section class="customer-hub" id="customerHub"><div class="hub-heading"><div><span class="eyebrow">DINE WITH SURI · LATUR</span><h2 data-t="yourOrders">Your orders & feedback</h2></div><button class="btn-top" id="refreshOrders" data-t="refresh">Refresh orders</button></div>
+<p data-t="trackingHelp">Send your order on WhatsApp. Contact the restaurant there for confirmation, delivery updates, changes, or feedback.</p><p id="orderMessage" role="status"></p><div id="customerOrders"></div>
+</section>
+<!-- Footer -->
+  <footer>
+    <div style="max-width: 600px; margin: 0 auto;">
+      <h3 style="font-family:'Cinzel', serif; font-size:1.2rem; color:#fff; margin-bottom:6px;">DINE WITH SURI</h3>
+      <p style="font-size:0.8rem; color:var(--text-muted);">
+        Experience Authentic Flavors | Coal Dum Biryani | Premium Regional Thalis
+      </p>
+      <div class="footer-links">
+        <a href="#brandStory">Our Story</a>
+        <a href="#menuSection">Menu</a>
+        <a href="javascript:void(0)" onclick="openReservationModal()">Book Table</a>
+        <a href="javascript:void(0)" onclick="openTrackerModal()">Order helping</a>
+      </div>
+      <p style="font-size:0.74rem; color:#595e72; margin-top:16px;">
+        Beside COCSIT College, Opposite Abhinav Complex, Ambajogai Road, Latur.<br>
+        Direct Orders / Inquiries: <strong>+91 8530008437</strong> | UPI: <strong>8530008437@ybl</strong>
+      </p>
+    </div>
+  </footer>
+
+  <button id="assistantToggle" class="assistant-toggle" aria-expanded="false" aria-controls="assistantPanel"><i class="fa-solid fa-comment" aria-hidden="true"></i> Ask Suri AI</button>
+  <section id="assistantPanel" class="assistant-panel" hidden aria-label="Suri AI order assistant">
+    <div class="assistant-heading"><div><strong>Suri AI</strong><small>Your menu & order assistant</small></div><button id="assistantClose" aria-label="Close assistant">&times;</button></div>
+    <p class="assistant-note">Ask in English, मराठी or हिन्दी. AI answers may need restaurant confirmation.</p>
+    <div id="assistantMessages" class="assistant-messages" role="log" aria-live="polite"><p class="assistant-bubble">Welcome to Dine with Suri! Ask about biryani portions, prices, delivery, or how to order.</p></div>
+    <div class="assistant-suggestions"><button type="button">Biryani portions?</button><button type="button">Vegetarian options?</button><button type="button">Delivery charges?</button></div>
+    <form id="assistantForm"><label class="sr-only" for="assistantInput">Your question</label><input id="assistantInput" placeholder="Ask about your order…" required maxlength="1500" autocomplete="off"><button id="assistantSend" type="submit" aria-label="Send question"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button></form>
+    <a class="assistant-contact" href="https://wa.me/918530008437" target="_blank" rel="noopener">Chat with the restaurant on WhatsApp</a>
+  </section>
+  <!-- Core Javascript Logic -->
+  <script src="/legacy.js"></script>
+  <script type="module" src="/src/app.js"></script>
+
+</body>
+</html>
